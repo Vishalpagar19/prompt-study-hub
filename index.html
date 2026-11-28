@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Useful AI prompts, study notes and practical guides for students, creators and professionals. English and Hindi resources in one place.">
+<meta name="theme-color" content="#101827">
+<title>Prompt & Study Hub — AI Prompts, Notes & Guides</title>
+<style>
+:root{--bg:#f5f7fb;--surface:#fff;--ink:#172033;--muted:#667085;--line:#e5e9f0;--accent:#635bff;--accent2:#14b8a6;--shadow:0 12px 32px rgba(25,35,60,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:radial-gradient(circle at 85% 10%,#3d3a9c 0,transparent 34%),linear-gradient(125deg,#101827,#202b48);color:#fff;padding:24px max(20px,calc((100% - 1120px)/2)) 58px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;margin:auto}.brand{font-weight:800;letter-spacing:.2px;font-size:18px}.brand span{color:#9c97ff}.navnote{color:#d5d8e7;font-size:13px}
+.hero{max-width:850px;margin:52px auto 0;text-align:center}.eyebrow{color:#b9b6ff;font-weight:700;font-size:12px;letter-spacing:1.8px;text-transform:uppercase}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:14px 0}.hero p{color:#d5d8e7;max-width:650px;margin:0 auto 25px}.searchwrap{display:flex;max-width:680px;margin:auto;background:#fff;padding:7px;border-radius:14px;box-shadow:0 14px 36px #070d1b55}.searchwrap input{border:0;outline:0;flex:1;min-width:0;padding:12px 14px;font:inherit;color:var(--ink)}.searchwrap button{border:0;background:var(--accent);color:#fff;padding:0 20px;border-radius:10px;font-weight:700;cursor:pointer}
+main{max-width:1120px;margin:-24px auto 60px;padding:0 20px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:30px}.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;box-shadow:var(--shadow)}.stat strong{display:block;font-size:22px}.stat span{color:var(--muted);font-size:13px}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:28px 0 14px}.sectionhead h2{font-size:23px;margin:0}.sectionhead p{color:var(--muted);margin:3px 0 0;font-size:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 22px}.filter{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;color:#344054;font-weight:650;cursor:pointer}.filter.active{background:#eeedff;border-color:#c9c6ff;color:#4c45d4}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 5px 18px rgba(25,35,60,.04);display:flex;flex-direction:column;min-width:0}.tag{font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#5b55d8;background:#f0efff;border-radius:6px;padding:5px 8px;align-self:flex-start}.card h3{margin:12px 0 5px;font-size:18px}.desc{color:var(--muted);font-size:14px;margin:0 0 12px}.lang{font-size:12px;color:#667085;font-weight:700;margin:4px 0}.prompt{white-space:pre-wrap;background:#f7f8fc;border:1px solid #edf0f5;border-radius:10px;padding:12px;font-size:13px;color:#344054;max-height:145px;overflow:auto}.note{font-size:13px;color:#475467;margin:11px 0 15px}.actions{display:flex;gap:8px;margin-top:auto}.copy{border:0;background:#635bff;color:#fff;border-radius:9px;padding:10px 13px;font-weight:700;cursor:pointer}.copy.secondary{background:#eef2f7;color:#344054}.copy:hover,.searchwrap button:hover{filter:brightness(.95)}.empty{grid-column:1/-1;text-align:center;padding:40px;color:var(--muted);background:#fff;border:1px dashed #cfd5df;border-radius:14px}
+footer{border-top:1px solid var(--line);padding:25px 20px;text-align:center;color:var(--muted);font-size:13px}footer strong{color:var(--ink)}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:12px 6px}.stat strong{font-size:19px}.navnote{display:none}.hero{margin-top:38px}.sectionhead{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <nav><div class="brand">Prompt<span>&</span>Study Hub</div><div class="navnote">Practical resources • English + हिन्दी</div></nav>
+  <section class="hero">
+    <div class="eyebrow">Learn smarter. Create faster.</div>
+    <h1>Useful prompts.<br>Clear notes. Real progress.</h1>
+    <p>Ready-to-use AI prompts, study notes and practical guides for students, creators and professionals — in English and Hindi.</p>
+    <div class="searchwrap"><input id="search" type="search" placeholder="Search prompts, Excel, exams, business…" aria-label="Search resources"><button id="searchBtn">Search</button></div>
+  </section>
+</header>
+<main>
+  <div class="stats">
+    <div class="stat"><strong id="resourceCount">12</strong><span>Starter resources</span></div>
+    <div class="stat"><strong>4</strong><span>Useful categories</span></div>
+    <div class="stat"><strong>2</strong><span>Languages</span></div>
+  </div>
+  <div class="sectionhead"><div><h2>Explore the library</h2><p>Choose a category or search for what you need.</p></div></div>
+  <div class="filters" id="filters">
+    <button class="filter active" data-cat="All">All resources</button>
+    <button class="filter" data-cat="Study">Study & Exams</button>
+    <button class="filter" data-cat="Excel">Excel & Office</button>
+    <button class="filter" data-cat="Business">Business</button>
+    <button class="filter" data-cat="Creation">Content Creation</button>
+  </div>
+  <section class="grid" id="cards" aria-live="polite"></section>
+</main>
+<footer><strong>Prompt & Study Hub</strong> · Built to make learning and everyday work easier.<br>Always verify important AI-generated information before using it.</footer>
+<script>
+const resources = [
+ {cat:"Study",title:"Understand any chapter",desc:"Turn a difficult chapter into a simple lesson.",prompt:"Act as a patient tutor. Teach me [chapter/topic] from the basics. Use simple English and Hindi explanations, everyday examples, key definitions, and a short recap. Then give me 5 practice questions with answers.",hi:"एक धैर्यवान शिक्षक की तरह [अध्याय/विषय] मुझे बिल्कुल शुरुआत से आसान भाषा में समझाओ। उदाहरण, मुख्य परिभाषाएँ और छोटा सारांश दो। अंत में उत्तर सहित 5 अभ्यास प्रश्न दो।",note:"Replace [chapter/topic] with your exact chapter. Try answering the practice questions without looking at the answers."},
+ {cat:"Study",title:"Create revision notes",desc:"Make concise notes for quick revision.",prompt:"Create exam-focused revision notes for [topic]. Include definitions, key points, important dates/formulas (if relevant), examples, common mistakes, and a 5-line summary. Keep the language simple and do not invent facts.",hi:"[विषय] के लिए परीक्षा-केंद्रित रिविज़न नोट्स बनाओ। परिभाषाएँ, मुख्य बिंदु, ज़रूरी तारीखें/सूत्र, उदाहरण, आम गलतियाँ और 5 पंक्तियों का सारांश शामिल करो। तथ्य मत गढ़ना।",note:"Compare the notes with your official textbook and syllabus."},
+ {cat:"Study",title:"Practice question paper",desc:"Generate a practice set by topic and difficulty.",prompt:"Prepare a practice test on [topic] for [class/board]. Include [number] questions: easy, medium and challenging. Match the syllabus I provide. Put the answer key after all questions and explain each answer briefly.",hi:"[कक्षा/बोर्ड] के लिए [विषय] पर अभ्यास टेस्ट बनाओ। आसान, मध्यम और कठिन स्तर के [संख्या] प्रश्न दो। मेरे दिए हुए सिलेबस के अनुसार प्रश्न बनाओ। अंत में उत्तर और छोटे स्पष्टीकरण दो।",note:"Use this for practice, not as a prediction of the actual exam paper."},
+ {cat:"Study",title:"Explain a maths problem",desc:"Understand each step instead of memorising.",prompt:"Solve this problem step by step: [paste problem]. First list the given information, identify the formula, explain why it applies, show the calculation, and verify the final answer. Use beginner-friendly language.",hi:"इस प्रश्न को चरण-दर-चरण हल करो: [प्रश्न लिखें]। पहले दी गई जानकारी लिखो, फिर सही सूत्र और उसका कारण समझाओ, गणना दिखाओ और अंतिम उत्तर जाँचो।",note:"Try the question yourself once before reading the solution."},
+ {cat:"Excel",title:"Explain an Excel formula",desc:"Learn what a formula does and when to use it.",prompt:"Explain the Excel formula [formula] in simple terms. Break down each argument, show a small sample table, give 3 practical examples, explain common errors, and suggest a similar practice task.",hi:"Excel के [formula] को आसान भाषा में समझाओ। हर argument का अर्थ, एक छोटी sample table, 3 उपयोगी उदाहरण, आम errors और एक अभ्यास प्रश्न दो।",note:"Test formulas on sample data before applying them to important files."},
+ {cat:"Excel",title:"Clean spreadsheet data",desc:"Get a safe, structured data-cleaning plan.",prompt:"I have spreadsheet data with [describe issues]. Suggest a step-by-step cleaning workflow in Excel. Include formulas or built-in tools, explain how to preserve the original data, and show how to validate the cleaned result.",hi:"मेरे spreadsheet में [समस्या बताएँ] जैसी दिक्कतें हैं। Excel में data साफ करने की step-by-step प्रक्रिया बताओ। मूल डेटा सुरक्षित रखने और परिणाम जाँचने का तरीका भी बताओ।",note:"Keep an untouched backup of the original spreadsheet."},
+ {cat:"Excel",title:"Build a monthly budget sheet",desc:"Plan a simple personal or project budget.",prompt:"Design a beginner-friendly monthly budget spreadsheet. Suggest columns, categories, useful formulas for totals and remaining balance, and a simple way to compare planned vs actual spending. Use fictional sample numbers.",hi:"एक आसान monthly budget spreadsheet का layout बनाओ। Columns, खर्च की categories, total और बची राशि के formulas तथा planned और actual खर्च की तुलना का तरीका बताओ। उदाहरण के लिए काल्पनिक numbers इस्तेमाल करो।",note:"Do not enter passwords, bank details or other sensitive information into AI tools."},
+ {cat:"Business",title:"Validate a business idea",desc:"Test demand before spending money.",prompt:"Evaluate this business idea: [idea] for [target audience] in [market]. Identify the customer problem, existing alternatives, possible demand signals, risks, low-cost validation experiments, and what evidence would make the idea a no-go. Separate facts from assumptions.",hi:"[बाज़ार] में [लक्षित ग्राहक] के लिए इस business idea का मूल्यांकन करो: [idea]। ग्राहक की समस्या, मौजूदा विकल्प, मांग के संकेत, जोखिम, कम लागत वाले परीक्षण और idea छोड़ने के संकेत बताओ। तथ्यों और अनुमानों को अलग रखो।",note:"Do not treat AI's market estimates as verified research. Talk to potential customers."},
+ {cat:"Business",title:"Create a customer profile",desc:"Clarify who a product is actually for.",prompt:"Create a practical customer profile for [product/service]. Include the likely user's needs, problems, buying triggers, objections, alternatives, and where I could interview or observe potential customers. Mark assumptions clearly.",hi:"[product/service] के लिए एक उपयोगी customer profile बनाओ। ग्राहक की ज़रूरतें, समस्याएँ, खरीदने के कारण, आपत्तियाँ, विकल्प और संभावित ग्राहकों से बात करने की जगहें बताओ। अनुमानों को स्पष्ट रूप से चिह्नित करो।",note:"Use interviews and real behaviour to correct the profile."},
+ {cat:"Business",title:"Write a simple business plan",desc:"Organise the idea into a one-page plan.",prompt:"Draft a one-page business plan for [idea]. Cover the problem, target customer, solution, pricing hypothesis, delivery, main costs, competitors, first 3 experiments, and success metrics. Flag missing information instead of guessing.",hi:"[idea] के लिए एक पेज का business plan बनाओ। समस्या, ग्राहक, समाधान, संभावित कीमत, delivery, मुख्य खर्च, competitors, पहले 3 परीक्षण और सफलता मापने के तरीके शामिल करो। जानकारी न हो तो अनुमान लगाने के बजाय बताओ।",note:"Start with a small test. Avoid large spending until demand is demonstrated."},
+ {cat:"Creation",title:"Write a short-form video script",desc:"Structure a clear 30–45 second video.",prompt:"Write a 30–45 second video script about [topic] for a global English-speaking audience. Start with a specific hook, explain one surprising but verifiable idea, use short spoken sentences, and end with a meaningful takeaway. Add suggested on-screen text and visual ideas. Do not invent facts.",hi:"[विषय] पर global English-speaking audience के लिए 30–45 सेकंड की video script लिखो। शुरुआत में आकर्षक hook, फिर एक रोचक लेकिन सत्यापित किया जा सकने वाला विचार और अंत में takeaway दो। On-screen text और visuals भी सुझाओ। तथ्य मत गढ़ना।",note:"Verify every factual claim and use visuals/music you have permission to use."},
+ {cat:"Creation",title:"Generate content ideas",desc:"Find focused ideas instead of generic topics.",prompt:"Give me 15 specific content ideas for [platform] about [niche], aimed at [audience]. For each, provide the audience's question, a distinct angle, a possible hook, and why it may be useful. Avoid duplicates and explain which ideas need fact-checking.",hi:"[audience] के लिए [niche] पर [platform] के 15 खास content ideas दो। हर idea के साथ दर्शक का सवाल, अलग angle, संभावित hook और उपयोगिता बताओ। दोहराव से बचो और fact-check की ज़रूरत वाले ideas चिह्नित करो।",note:"Choose ideas based on audience problems and test performance; don't assume every idea will go viral."},
+ {cat:"Creation",title:"Improve a video title",desc:"Make a title clearer without misleading viewers.",prompt:"Improve this video title: [title]. Give 10 options that are clear, specific and curiosity-driven without clickbait. Keep the core meaning accurate. Briefly explain the strongest 3 choices for [audience/platform].",hi:"इस video title को बेहतर बनाओ: [title]। बिना भ्रामक clickbait के 10 स्पष्ट, खास और curiosity पैदा करने वाले विकल्प दो। मूल अर्थ सही रखो और सबसे अच्छे 3 विकल्पों का कारण बताओ।",note:"A strong title must accurately match the actual video."}
+];
+let active="All";
+const cards=document.getElementById("cards"), search=document.getElementById("search");
+function render(){
+ const q=search.value.trim().toLowerCase();
+ const filtered=resources.filter(r=>(active==="All"||r.cat===active)&&[r.title,r.desc,r.prompt,r.hi,r.cat].join(" ").toLowerCase().includes(q));
+ cards.innerHTML="";
+ if(!filtered.length){cards.innerHTML='<div class="empty">No matching resources. Try another keyword or category.</div>';return;}
+ filtered.forEach((r)=>{
+  const el=document.createElement("article");el.className="card";
+  const tag=document.createElement("span");tag.className="tag";tag.textContent=r.cat;
+  const h=document.createElement("h3");h.textContent=r.title;
+  const d=document.createElement("p");d.className="desc";d.textContent=r.desc;
+  const le=document.createElement("div");le.className="lang";le.textContent="ENGLISH PROMPT";
+  const p=document.createElement("div");p.className="prompt";p.textContent=r.prompt;
+  const lh=document.createElement("div");lh.className="lang";lh.textContent="हिन्दी PROMPT";
+  const ph=document.createElement("div");ph.className="prompt";ph.textContent=r.hi;
+  const n=document.createElement("p");n.className="note";n.textContent="Tip: "+r.note;
+  const actions=document.createElement("div");actions.className="actions";
+  const b=document.createElement("button");b.className="copy";b.textContent="Copy English";
+  b.addEventListener("click",()=>copy(r.prompt,b,"Copy English"));
+  const bh=document.createElement("button");bh.className="copy secondary";bh.textContent="Copy हिन्दी";
+  bh.addEventListener("click",()=>copy(r.hi,bh,"Copy हिन्दी"));
+  actions.append(b,bh);el.append(tag,h,d,le,p,lh,ph,n,actions);cards.append(el);
+ });
+}
+async function copy(value,button,label){
+ try{await navigator.clipboard.writeText(value);button.textContent="Copied ✓";setTimeout(()=>button.textContent=label,1400);}
+ catch(e){const t=document.createElement("textarea");t.value=value;document.body.appendChild(t);t.select();try{document.execCommand("copy");button.textContent="Copied ✓";}catch(err){button.textContent="Select text";}t.remove();setTimeout(()=>button.textContent=label,1400);}
+}
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{document.querySelector(".filter.active").classList.remove("active");btn.classList.add("active");active=btn.dataset.cat;render();}));
+search.addEventListener("input",render);document.getElementById("searchBtn").addEventListener("click",render);
+document.getElementById("resourceCount").textContent=resources.length;
+render();
+</script>
+</body>
+</html>
